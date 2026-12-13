@@ -6,7 +6,8 @@ on:
       - '.github/workflows/Package.yml'
       - '.github/diy/main.sh'
   schedule:
-    - cron: '10 01 * * 0'
+    # 北京时间每周日 10:00（UTC+8），对应 UTC 周日 02:00
+    - cron: '00 02 * * 0'
   repository_dispatch:
   workflow_dispatch:
     inputs:
